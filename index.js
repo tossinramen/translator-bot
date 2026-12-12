@@ -95,7 +95,7 @@ client.on('messageCreate', async (message) => {
     if (!text || text === message.content.trim()) return;
 
     await message.reply({
-      content: `🌐 ${text}`,
+      content: text,
       allowedMentions: { repliedUser: false, parse: [] }, // don't ping anyone
     });
   } catch (err) {
