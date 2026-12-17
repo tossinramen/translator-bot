@@ -1,0 +1,1 @@
+Translation bot that translates every message to another language, making it easy to converse between people who don't share a language. Uses discord api and claude api to translate. Incorporated into bet tracker app. 
